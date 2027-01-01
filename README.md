@@ -514,6 +514,7 @@
 | [0162-find-peak-element](https://github.com/tanusattri/LeetCode-DSA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanusattri/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/tanusattri/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/tanusattri/LeetCode-DSA/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/tanusattri/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/tanusattri/LeetCode-DSA/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/tanusattri/LeetCode-DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -561,6 +562,7 @@
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/tanusattri/LeetCode-DSA/tree/master/0278-first-bad-version) |
 | [1095-find-in-mountain-array](https://github.com/tanusattri/LeetCode-DSA/tree/master/1095-find-in-mountain-array) |
 ## Tree
 |  |
